@@ -1,0 +1,6 @@
+{"intro":["Dhaba ho ya hotel,","tandoor roz garam...","Mamta Bhoj hai saath!"],"outro":["Bulk order ke liye","aaj hi call karein!"],"seconds":2.4,"music_seed":3332,
+"scenes":[
+{"character":"dhaba-chef-tandoori-roti","l1":"Tandoori roti,","l2":"karak aur soft!","pack":"tandoori-atta","light":[255,225,200],"dark":[60,40,40]},
+{"character":"dhaba-chef-tandoori-roti","l1":"Tandoori Atta,","l2":"bulk packs mein!","pack":"tandoori-atta","light":[255,236,214],"dark":[150,60,30]},
+{"character":"halwai-uncle-laddoo","l1":"Halwai ke laddoo,","l2":"bulk besan se!","pack":"besan","light":[255,225,215],"dark":[150,25,50]},
+{"character":"kirana-uncle","l1":"Dealer chahiye,","l2":"apne shehar mein!","pack":"maida","light":[225,245,225],"dark":[40,120,70]}]}
