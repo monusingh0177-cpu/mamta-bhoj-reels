@@ -1,0 +1,6 @@
+{"intro":["Sardi ki shaam,","Maa ki rasoi,","aur Mamta Bhoj!"],"outro":["Ghar ka swaad,","Mamta Bhoj ke saath"],"seconds":2.4,"music_seed":3333,
+"scenes":[
+{"character":"mamta-maa-pakode","l1":"Thandi shaam,","l2":"garam pakode!","pack":"besan","light":[255,246,200],"dark":[110,150,40]},
+{"character":"dadi-pinni","l1":"Dadi ki pinni,","l2":"sardi ki jaan!","pack":"chakki-atta","light":[250,228,205],"dark":[130,60,30]},
+{"character":"mamta-maa-halwa","l1":"Garma-garam","l2":"sooji halwa!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"mamta-maa-laddoo","l1":"Besan laddoo,","l2":"Maa ka pyaar!","pack":"besan","light":[255,232,190],"dark":[170,100,20]}]}
