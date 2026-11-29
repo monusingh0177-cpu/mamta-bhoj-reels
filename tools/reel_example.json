@@ -1,0 +1,13 @@
+{"intro":["Mamta Bhoj","ki rasoi se...","Milo hamari poori family se!"],"outro":["Ek brand,","har rasoi ka saathi"],"seconds":2.0,"music_seed":29,
+"scenes":[
+{"character":"mamta-maa-roti","l1":"Garam phulke,","l2":"chakki se seedhe!","pack":"chakki-atta","light":[255,236,214],"dark":[226,120,46]},
+{"character":"mamta-maa-upma","l1":"Rava upma,","l2":"10 minute mein!","pack":"sooji-rava","light":[220,245,240],"dark":[30,140,130]},
+{"character":"mamta-maa-halwa","l1":"Sooji halwa,","l2":"daana-daana!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"mamta-maa-puri","l1":"Puri phooli","l2":"phooli!","pack":"chakki-atta","light":[255,240,210],"dark":[214,96,40]},
+{"character":"mamta-maa-pakode","l1":"Chai ke saath","l2":"besan pakode!","pack":"besan","light":[255,246,200],"dark":[110,150,40]},
+{"character":"mamta-maa-laddoo","l1":"Besan laddoo,","l2":"ghar ki mithaas!","pack":"besan","light":[255,232,190],"dark":[170,100,20]},
+{"character":"dadi-pinni","l1":"Dadi ki pinni,","l2":"sardi ki jaan!","pack":"chakki-atta","light":[250,228,205],"dark":[130,60,30]},
+{"character":"kids-tiffin","l1":"Tiffin mein paratha,","l2":"bachche khush!","pack":"chakki-atta","light":[230,240,255],"dark":[90,110,210]},
+{"character":"dhaba-chef-tandoori-roti","l1":"Dhaba wali","l2":"tandoori roti!","pack":"tandoori-atta","light":[255,225,200],"dark":[60,40,40]},
+{"character":"halwai-uncle-laddoo","l1":"Shaadi ke laddoo,","l2":"bulk mein!","pack":"besan","light":[255,225,215],"dark":[150,25,50]},
+{"character":"kirana-uncle","l1":"Har dukaan pe","l2":"Mamta Bhoj!","pack":"maida","light":[225,245,225],"dark":[40,120,70]}]}
