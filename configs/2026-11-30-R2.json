@@ -1,0 +1,6 @@
+{"intro":["Shaadi season aa gaya!","Halwai bhaiya,","bulk order taiyaar?"],"outro":["Mamta Bhoj -","har bhatti ka saathi"],"seconds":2.4,"music_seed":3342,
+"scenes":[
+{"character":"halwai-uncle-laddoo","l1":"Shaadi ke laddoo,","l2":"besan bulk mein!","pack":"besan","light":[255,225,215],"dark":[150,25,50]},
+{"character":"mamta-maa-puri","l1":"Hazaar puri,","l2":"26 kg atta pack!","pack":"chakki-atta","light":[255,240,210],"dark":[214,96,40]},
+{"character":"mamta-maa-halwa","l1":"Sooji halwa,","l2":"bhoj ki shaan!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"kirana-uncle","l1":"Kirana dukaan pe","l2":"stock taiyaar!","pack":"maida","light":[225,245,225],"dark":[40,120,70]}]}
