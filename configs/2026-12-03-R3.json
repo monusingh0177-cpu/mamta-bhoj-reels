@@ -1,0 +1,6 @@
+{"intro":["Ghar ki yaad aayi?","Maa ke haath ka swaad...","Mamta Bhoj ke saath!"],"outro":["Maa ka pyaar,","har roti mein"],"seconds":2.4,"music_seed":3373,
+"scenes":[
+{"character":"mamta-maa-roti","l1":"Maa ki garam roti,","l2":"ghee lagake!","pack":"chakki-atta","light":[255,236,214],"dark":[200,100,40]},
+{"character":"mamta-maa-puri","l1":"Sunday ki puri,","l2":"Maa ke haath ki!","pack":"chakki-atta","light":[255,240,210],"dark":[214,96,40]},
+{"character":"mamta-maa-halwa","l1":"Pooja ka halwa,","l2":"sooji se bana!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"mamta-maa-laddoo","l1":"Besan laddoo,","l2":"pyaar se bandhe!","pack":"besan","light":[255,232,190],"dark":[170,100,20]}]}
