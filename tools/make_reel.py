@@ -56,6 +56,18 @@ def shadowed(base, img, xy):
     sh.putalpha(a); sh = sh.filter(ImageFilter.GaussianBlur(14))
     base.alpha_composite(sh, (xy[0], xy[1] + 18)); base.alpha_composite(img, xy)
 
+def fitfont(s, path, size, maxw=W - 64, d=ImageDraw.Draw(Image.new('L', (1, 1)))):
+    while size > 20 and d.textlength(s, font=ImageFont.truetype(path, size)) > maxw: size -= 2
+    return ImageFont.truetype(path, size)
+
+def fitvar(s, size, maxw=W - 64, d=ImageDraw.Draw(Image.new('L', (1, 1)))):
+    while True:
+        f = ImageFont.truetype(B + 'Lora-Italic-Variable.ttf', size)
+        try: f.set_variation_by_name('Bold Italic')
+        except Exception: pass
+        if size <= 20 or d.textlength(s, font=f) <= maxw: return f
+        size -= 2
+
 def text_center(d, y, s, f, fill, alpha=255):
     d.text((W // 2, y), s, font=f, fill=fill + (alpha,), anchor='mm')
 
@@ -64,8 +76,10 @@ def scene_frame(i, t):
     n, l1, l2, pk, light, dark = SCENES[i]
     key = i
     if key not in CACHE:
-        CACHE[key] = (bg(light, dark), fit(CH(n), 700), fit(PK[pk], 330))
-    b, ch, pack = CACHE[key]
+        c0 = fit(CH(n), 700)
+        if c0.width > W - 32: c0 = c0.resize((W - 32, int(c0.height * (W - 32) / c0.width)), Image.LANCZOS)
+        CACHE[key] = (bg(light, dark), c0, fit(PK[pk], 330), (c0.getbbox() or (0, 0, 0, 0))[0])
+    b, ch, pack, bx = CACHE[key]
     im = b.convert('RGBA').copy()
     # table
     d = ImageDraw.Draw(im)
@@ -73,7 +87,8 @@ def scene_frame(i, t):
     # character: slide from left + slow zoom
     z = 1 + 0.05 * t / SD
     c2 = ch.resize((int(ch.width * z), int(ch.height * z)), Image.BILINEAR)
-    x = int(-40 - 300 * (1 - ease(t / 0.45)))
+    x0 = 16 - int(bx * z) - (c2.width - ch.width) // 2
+    x = int(x0 - 300 * (1 - ease(t / 0.45)))
     im.alpha_composite(c2, (x, 1060 - c2.height))
     # pack pop
     s = ease((t - 0.35) / 0.4)
@@ -85,13 +100,14 @@ def scene_frame(i, t):
     a1 = int(255 * ease((t - 0.15) / 0.35)); a2 = int(255 * ease((t - 0.4) / 0.35))
     head = (255,255,255) if sum(dark) < 330 else (150,20,40)
     tl = Image.new('RGBA', (W, H)); td = ImageDraw.Draw(tl)
-    f1 = FB if td.textlength(l1, font=FB) < W - 60 else ImageFont.truetype(B + 'Poppins-Bold.ttf', 52)
+    f1 = fitfont(l1, B + 'Poppins-Bold.ttf', 64)
+    fi = fitvar(l2, 40, W - 124)
     td.text((W // 2 + 3, 183), l1, font=f1, fill=(0,0,0,int(a1*0.25)), anchor='mm')
     td.text((W // 2, 180), l1, font=f1, fill=(255,255,255,a1) if sum(dark) < 330 else (130,20,40,a1), anchor='mm')
     yy = 262 + int(20 * (1 - ease((t - 0.4) / 0.35)))
-    pw = td.textlength(l2, font=FI) + 60
+    pw = td.textlength(l2, font=fi) + 60
     td.rounded_rectangle([W//2 - pw/2, yy - 38, W//2 + pw/2, yy + 38], 38, fill=NAVY + (a2,))
-    td.text((W // 2, yy), l2, font=FI, fill=GOLD + (a2,), anchor='mm')
+    td.text((W // 2, yy), l2, font=fi, fill=GOLD + (a2,), anchor='mm')
     im.alpha_composite(tl)
     badge(im); cta(im)
     return im.convert('RGB')
@@ -99,9 +115,9 @@ def scene_frame(i, t):
 def intro_frame(t):
     im = bg((255,244,214), (201,122,28)).convert('RGBA'); d = ImageDraw.Draw(im)
     a = int(255 * ease(t / 0.6))
-    text_center(d, 470, CFG['intro'][0], ImageFont.truetype(B + 'Poppins-Bold.ttf', int(80 + 10 * ease(t / 0.6))), (150,20,40), a)
-    text_center(d, 560, CFG['intro'][1], FI, NAVY, int(255 * ease((t - 0.5) / 0.5)))
-    text_center(d, 660, CFG['intro'][2], FB2, (90,40,10), int(255 * ease((t - 0.9) / 0.5)))
+    text_center(d, 470, CFG['intro'][0], fitfont(CFG['intro'][0], B + 'Poppins-Bold.ttf', int(80 + 10 * ease(t / 0.6))), (150,20,40), a)
+    text_center(d, 560, CFG['intro'][1], fitvar(CFG['intro'][1], 40), NAVY, int(255 * ease((t - 0.5) / 0.5)))
+    text_center(d, 660, CFG['intro'][2], fitfont(CFG['intro'][2], B + 'Poppins-Bold.ttf', 34), (90,40,10), int(255 * ease((t - 0.9) / 0.5)))
     # all characters peeking in a row
     names = [s[0] for s in SCENES]
     for k, n in enumerate(names):
@@ -109,7 +125,7 @@ def intro_frame(t):
         c = CACHE['mini'][k]
         s = ease((t - 0.2 - k * 0.07) / 0.4)
         if s > 0:
-            x = int(-40 + k * (W - 120) / max(1, len(names) - 1)) - c.width // 3 if len(names) > 1 else (W - c.width) // 2
+            x = int(16 + k * (W - 32 - c.width) / (len(names) - 1)) if len(names) > 1 else (W - c.width) // 2
             im.alpha_composite(c, (x, int(H - 130 - c.height + (1 - s) * 300)))
     badge(im); cta(im)
     return im.convert('RGB')
@@ -117,8 +133,8 @@ def intro_frame(t):
 def outro_frame(t):
     im = bg((80,100,190), NAVY).convert('RGBA'); d = ImageDraw.Draw(im)
     a = int(255 * ease(t / 0.5))
-    text_center(d, 230, CFG['outro'][0], FB, (255,255,255), a)
-    text_center(d, 310, CFG['outro'][1], FI, GOLD, int(255 * ease((t - 0.3) / 0.5)))
+    text_center(d, 230, CFG['outro'][0], fitfont(CFG['outro'][0], B + 'Poppins-Bold.ttf', 64), (255,255,255), a)
+    text_center(d, 310, CFG['outro'][1], fitvar(CFG['outro'][1], 40), GOLD, int(255 * ease((t - 0.3) / 0.5)))
     keys = ['chakki-atta', 'tandoori-atta', 'maida', 'sooji-rava', 'besan']
     pos = [(20, 430), (250, 400), (480, 430), (130, 640), (370, 640)]
     for k, (key, (x, y)) in enumerate(zip(keys, pos)):
