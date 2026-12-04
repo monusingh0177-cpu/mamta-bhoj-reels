@@ -1,0 +1,6 @@
+{"intro":["Mehmaan aaye!","Khatirdari ki tayyari...","Mamta Bhoj ke saath"],"outro":["Mehmaan khush,","ghar mein raunak!"],"seconds":2.4,"music_seed":3383,
+"scenes":[
+{"character":"mamta-maa-pakode","l1":"Pehle chai ke","l2":"saath pakode!","pack":"besan","light":[255,246,200],"dark":[110,150,40]},
+{"character":"mamta-maa-puri","l1":"Phir garam","l2":"phooli puri!","pack":"chakki-atta","light":[255,240,210],"dark":[214,96,40]},
+{"character":"mamta-maa-halwa","l1":"Sooji halwa,","l2":"meetha swagat!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"mamta-maa-laddoo","l1":"Jaate waqt","l2":"besan laddoo!","pack":"besan","light":[255,232,190],"dark":[170,100,20]}]}
