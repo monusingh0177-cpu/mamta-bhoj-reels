@@ -1,0 +1,6 @@
+{"intro":["Dadi ki rasoi","sardi ki shaam...","Yaadon wala swaad!"],"outro":["Pidhiyon ka swaad,","Mamta Bhoj ke saath"],"seconds":2.4,"music_seed":3393,
+"scenes":[
+{"character":"dadi-pinni","l1":"Dadi ki pinni,","l2":"ghee aur atta!","pack":"chakki-atta","light":[250,228,205],"dark":[130,60,30]},
+{"character":"mamta-maa-halwa","l1":"Sooji halwa,","l2":"puja ka prasad!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"halwai-uncle-laddoo","l1":"Boondi laddoo,","l2":"khushi ke din!","pack":"besan","light":[255,225,215],"dark":[150,25,50]},
+{"character":"mamta-maa-roti","l1":"Raat ki roti,","l2":"garam-garam!","pack":"chakki-atta","light":[255,236,214],"dark":[226,120,46]}]}
