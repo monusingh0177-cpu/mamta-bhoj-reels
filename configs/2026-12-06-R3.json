@@ -1,0 +1,6 @@
+{"intro":["Sunday Special","Mamta Bhoj ke saath","Family dinner ready!"],"outro":["Har Sunday,","ghar ka swaad!"],"seconds":2.4,"music_seed":3403,
+"scenes":[
+{"character":"mamta-maa-pakode","l1":"Sunday ki chai,","l2":"besan pakode!","pack":"besan","light":[255,246,200],"dark":[110,150,40]},
+{"character":"dhaba-chef-tandoori-roti","l1":"Dhaba style","l2":"tandoori roti!","pack":"tandoori-atta","light":[255,225,200],"dark":[60,40,40]},
+{"character":"mamta-maa-puri","l1":"Garam puri,","l2":"family ke saath!","pack":"chakki-atta","light":[255,240,210],"dark":[214,96,40]},
+{"character":"mamta-maa-halwa","l1":"Khane ke baad,","l2":"sooji halwa!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]}]}
