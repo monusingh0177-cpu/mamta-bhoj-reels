@@ -1,0 +1,6 @@
+{"intro":["Ghar aa gaye!","Maa ki rasoi","phir se mehki..."],"outro":["Mamta Bhoj,","ghar ka swaad"],"seconds":2.4,"music_seed":3413,
+"scenes":[
+{"character":"mamta-maa-puri","l1":"Swagat mein","l2":"garam puri!","pack":"chakki-atta","light":[255,240,210],"dark":[214,96,40]},
+{"character":"mamta-maa-roti","l1":"Maa ke phulke,","l2":"hostel mein kahan!","pack":"chakki-atta","light":[255,236,214],"dark":[226,120,46]},
+{"character":"dadi-pinni","l1":"Dadi ki pinni,","l2":"bag mein pack!","pack":"chakki-atta","light":[250,228,205],"dark":[130,60,30]},
+{"character":"mamta-maa-laddoo","l1":"Besan laddoo,","l2":"pyaar ka dabba!","pack":"besan","light":[255,232,190],"dark":[170,100,20]}]}
