@@ -1,0 +1,6 @@
+{"intro":["Shaadi season!","Mithaai ki taiyaari","Mamta Bhoj ke saath"],"outro":["Har khushi mein,","Mamta Bhoj ki mithaas"],"seconds":2.4,"music_seed":3443,
+"scenes":[
+{"character":"halwai-uncle-laddoo","l1":"Boondi laddoo,","l2":"baraat ke liye!","pack":"besan","light":[255,228,200],"dark":[200,90,20]},
+{"character":"mamta-maa-laddoo","l1":"Besan laddoo,","l2":"ghee mein bhuna!","pack":"besan","light":[255,236,195],"dark":[165,95,25]},
+{"character":"mamta-maa-halwa","l1":"Sooji halwa,","l2":"mehmaano ke liye!","pack":"sooji-rava","light":[255,232,205],"dark":[175,70,35]},
+{"character":"dadi-pinni","l1":"Dadi ki pinni,","l2":"vidaai ka shagun!","pack":"chakki-atta","light":[248,226,210],"dark":[125,55,35]}]}
