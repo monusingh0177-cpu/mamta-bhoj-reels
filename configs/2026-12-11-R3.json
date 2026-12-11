@@ -1,0 +1,6 @@
+{"intro":["Thaki shaam?","Ghar aao,","Maa ki rasoi taiyaar hai!"],"outro":["Shaam ka sukoon,","Mamta Bhoj ke saath"],"seconds":2.4,"music_seed":3453,
+"scenes":[
+{"character":"mamta-maa-pakode","l1":"Garam chai,","l2":"kurkure pakode!","pack":"besan","light":[255,246,200],"dark":[110,150,40]},
+{"character":"mamta-maa-halwa","l1":"Thand mein","l2":"garam sooji halwa!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"mamta-maa-roti","l1":"Raat ko","l2":"naram phulke!","pack":"chakki-atta","light":[255,236,214],"dark":[226,120,46]},
+{"character":"mamta-maa-laddoo","l1":"Aur meetha?","l2":"Besan laddoo!","pack":"besan","light":[255,232,190],"dark":[170,100,20]}]}
