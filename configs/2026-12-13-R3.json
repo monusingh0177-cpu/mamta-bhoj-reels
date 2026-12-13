@@ -1,0 +1,6 @@
+{"intro":["Sardi ki shaam","aur garam rasoi...","Mamta Bhoj ke saath!"],"outro":["Sardi ho ya tyohaar,","Mamta Bhoj har baar"],"seconds":2.4,"music_seed":3473,
+"scenes":[
+{"character":"mamta-maa-pakode","l1":"Thand mein chai,","l2":"garam pakode!","pack":"besan","light":[255,246,200],"dark":[110,150,40]},
+{"character":"dadi-pinni","l1":"Dadi ki pinni,","l2":"sardi ki jaan!","pack":"chakki-atta","light":[250,228,205],"dark":[130,60,30]},
+{"character":"mamta-maa-roti","l1":"Raat ko phulke,","l2":"tawe se seedhe!","pack":"chakki-atta","light":[255,236,214],"dark":[226,120,46]},
+{"character":"dhaba-chef-tandoori-roti","l1":"Angeethi wali","l2":"tandoori roti!","pack":"tandoori-atta","light":[255,225,200],"dark":[60,40,40]}]}
