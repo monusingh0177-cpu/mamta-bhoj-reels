@@ -1,0 +1,6 @@
+{"intro":["Beti ki rasoi","Maa ki seekh se...","Mamta Bhoj ke saath!"],"outro":["Maa ki seekh,","har nivaale mein"],"seconds":2.4,"music_seed":3513,
+"scenes":[
+{"character":"mamta-maa-roti","l1":"Pehli gol roti,","l2":"Maa ne sikhayi!","pack":"chakki-atta","light":[255,236,214],"dark":[226,120,46]},
+{"character":"mamta-maa-halwa","l1":"Sooji bhuno,","l2":"dheemi aanch pe!","pack":"sooji-rava","light":[255,238,200],"dark":[190,110,30]},
+{"character":"mamta-maa-pakode","l1":"Besan ghol,","l2":"garam pakode!","pack":"besan","light":[255,236,196],"dark":[176,104,24]},
+{"character":"mamta-maa-laddoo","l1":"Laddoo bandho,","l2":"pyaar se!","pack":"besan","light":[255,232,190],"dark":[170,100,20]}]}
