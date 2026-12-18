@@ -1,0 +1,6 @@
+{"intro":["Aaj ki shaam","bazaar ka swaad,","ghar pe banao!"],"outro":["Mamta Bhoj ke saath,","har shaam khaas!"],"seconds":2.4,"music_seed":3523,
+"scenes":[
+{"character":"mamta-maa-pakode","l1":"Thand mein chai,","l2":"garam pakode!","pack":"besan","light":[255,246,200],"dark":[110,150,40]},
+{"character":"dhaba-chef-tandoori-roti","l1":"Dhaba jaisi roti,","l2":"ab ghar pe!","pack":"tandoori-atta","light":[255,225,200],"dark":[60,40,40]},
+{"character":"halwai-uncle-laddoo","l1":"Halwai jaise laddoo,","l2":"ghar ki mehfil!","pack":"besan","light":[255,225,215],"dark":[150,25,50]},
+{"character":"mamta-maa-halwa","l1":"Aakhir mein halwa,","l2":"pyaar wala!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]}]}
