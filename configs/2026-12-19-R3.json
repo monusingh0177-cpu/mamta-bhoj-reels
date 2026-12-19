@@ -1,0 +1,6 @@
+{"intro":["Mehmaan aaye!","Maa ki rasoi taiyaar","jhatpat swagat!"],"outro":["Mamta Bhoj,","har mehmaan ka swaad"],"seconds":2.4,"music_seed":3533,
+"scenes":[
+{"character":"mamta-maa-pakode","l1":"Pehle chai ke","l2":"saath pakode!","pack":"besan","light":[255,246,200],"dark":[110,150,40]},
+{"character":"mamta-maa-puri","l1":"Garam puri,","l2":"phooli-phooli!","pack":"chakki-atta","light":[255,240,210],"dark":[214,96,40]},
+{"character":"mamta-maa-halwa","l1":"Sooji halwa,","l2":"ghee wala!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"mamta-maa-laddoo","l1":"Jaate waqt","l2":"besan laddoo!","pack":"besan","light":[255,232,190],"dark":[170,100,20]}]}
