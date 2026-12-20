@@ -1,0 +1,6 @@
+{"intro":["Alaav ki shaam","sab saath baithe,","Maa ki rasoi se..."],"outro":["Sardi ki shaam,","Mamta Bhoj ke saath"],"seconds":2.4,"music_seed":3543,
+"scenes":[
+{"character":"mamta-maa-pakode","l1":"Alaav ke paas","l2":"chai aur pakode!","pack":"besan","light":[255,240,200],"dark":[160,90,20]},
+{"character":"mamta-maa-puri","l1":"Garam puri,","l2":"thandi raat mein!","pack":"chakki-atta","light":[255,236,210],"dark":[200,90,40]},
+{"character":"dadi-pinni","l1":"Dadi ki pinni,","l2":"sardi ka khazana!","pack":"chakki-atta","light":[250,228,205],"dark":[130,60,30]},
+{"character":"mamta-maa-halwa","l1":"Sooji halwa,","l2":"mithaas bhari shaam","pack":"sooji-rava","light":[255,232,200],"dark":[180,70,30]}]}
