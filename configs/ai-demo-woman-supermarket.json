@@ -1,0 +1,28 @@
+{
+ "name": "ai-demo-woman-supermarket",
+ "style": "Photorealistic cinematic vertical 9:16 frame, premium Indian supermarket flour aisle, warm golden lighting, shelves neatly stocked with plain unbranded flour bags, shallow depth of field.",
+ "shots": [
+  {"pack": "chakki-atta", "pack_box": [520, 560, 170], "seeds": [11],
+   "frame_prompt": "Wide shot: a young Indian woman in her late 20s with a long braid, wearing a teal cotton kurta and light dupatta, stands in the aisle with a shopping trolley and reaches towards the shelf where this exact Mamta Bhoj Chakki Atta bag sits at eye level, looking at it with interest. Her full body is visible and centered.",
+   "motion_prompt": "The woman slowly reaches out and picks the flour bag from the shelf, the camera slowly dollies in, smooth natural motion."},
+  {"pack": "chakki-atta", "pack_box": [184, 660, 400], "seeds": [11],
+   "frame_prompt": "Medium close-up, waist up: the same young Indian woman with a long braid in a teal cotton kurta holds this exact flour bag with both hands at chest height towards the camera and smiles, satisfied. Her face and the whole bag are inside the frame.",
+   "motion_prompt": "She gently tilts the bag towards the camera, looks at it, then smiles at the camera and nods, subtle handheld push-in."},
+  {"pack": "chakki-atta", "pack_box": [234, 880, 300], "seeds": [11],
+   "frame_prompt": "Medium shot: the same young Indian woman with a long braid in a teal cotton kurta stands behind a shopping trolley with both hands on the handle; this exact flour bag lies on top inside the trolley facing the camera; she smiles warmly at the camera.",
+   "motion_prompt": "She pushes the trolley slowly towards the camera and smiles warmly, the camera tracks back smoothly."}
+ ],
+ "voice_desc": "Divya speaks in a warm, cheerful and friendly tone at a moderate pace, with a very clear, close-sounding recording and no background noise.",
+ "voice": [
+  {"at": 0.4, "max": 3.8, "text": "रोज़ की रोटी के लिए, कौन सा आटा लूँ?"},
+  {"at": 5.3, "max": 4.2, "text": "ममता भोज चक्की आटा। कानपुर की अपनी चक्की से।"},
+  {"at": 10.3, "max": 4.2, "text": "बस यही लेना है, पूरे परिवार के लिए।"},
+  {"at": 15.3, "max": 5.0, "text": "ऑर्डर के लिए व्हाट्सऐप करें। सात नौ शून्य पाँच तीन, सात सात नौ सात एक।"}
+ ],
+ "total_seconds": 20.6,
+ "finish": {"hook": ["Roz ki roti ke liye", "kaunsa atta loon?"], "hook_until": 3.6, "hook_y": 1090,
+  "end_title": "Mamta Bhoj Chakki Atta", "end_sub": "Kanpur ki apni chakki se, seedha aapki rasoi tak",
+  "packs": ["chakki-atta", "tandoori-atta", "maida", "besan"],
+  "points": ["Kanpur (Chaubepur) ki apni mill", "Retail packs: 500 g, 1, 2, 5 kg", "Bulk supply: 26 kg & 50 kg", "ISO 9001:2015 | FSSAI licensed"],
+  "end_seconds": 5.5, "music_seed": 3571, "cover_t": 7.0}
+}

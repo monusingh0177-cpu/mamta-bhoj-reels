@@ -130,10 +130,28 @@ def end_card(cfg, bdg):
     return im.convert("RGB")
 
 
+def logo_card(path, maxw=200, maxh=150, pad=12):
+    """Original Mamta Bhoj logo (from the website) on a soft white rounded card."""
+    lg = Image.open(path).convert("RGBA")
+    bb = lg.getbbox()
+    if bb:
+        lg = lg.crop(bb)
+    sc = min(maxw / lg.width, maxh / lg.height)
+    lg = lg.resize((max(1, int(lg.width * sc)), max(1, int(lg.height * sc))), Image.LANCZOS)
+    card = Image.new("RGBA", (lg.width + 2 * pad, lg.height + 2 * pad), (0, 0, 0, 0))
+    d = ImageDraw.Draw(card)
+    d.rounded_rectangle([0, 0, card.width - 1, card.height - 1], radius=22, fill=(255, 255, 255, 235))
+    card.alpha_composite(lg, (pad, pad))
+    return card
+
+
 def main(raw, cfgp, out):
     cfg = json.load(open(cfgp))
     tmp = tempfile.mkdtemp()
-    bdg = badge(180)
+    if cfg.get("logo") and os.path.exists(cfg["logo"]):
+        bdg = logo_card(cfg["logo"])
+    else:
+        bdg = badge(180)
     # overlay layers
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ov.alpha_composite(bdg, (W - bdg.width - 22, 22))
@@ -150,19 +168,22 @@ def main(raw, cfgp, out):
     subprocess.check_call([sys.executable, os.path.join(ROOT, "tools", "music.py"), str(total),
                            str(cfg.get("music_seed", 7)), f"{tmp}/music.wav"])
     fc = (
-        f"[0:v]scale={W}:{H},setsar=1,fps=24[v0];"
+        f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,fps=24[v0];"
         f"[v0][1:v]overlay=0:0[v1];"
         f"[2:v]format=rgba,fade=t=in:st=0.3:d=0.4:alpha=1,fade=t=out:st={hu-0.4}:d=0.4:alpha=1[hk];"
         f"[v1][hk]overlay=0:0:enable='between(t,0,{hu})'[v2];"
         f"[3:v]scale={W}:{H},setsar=1,fps=24,trim=duration={es},fade=t=in:st=0:d=0.4[ve];"
         f"[v2][ve]concat=n=2:v=1:a=0,format=yuv420p[v];"
-        f"[4:a]volume=0.9,afade=t=out:st={total-1}:d=1[a]"
+        + (f"[4:a]volume=0.22[m];[5:a]aresample=48000,apad,atrim=duration={total},volume=1.0[vo];"
+           f"[m][vo]amix=inputs=2:normalize=0:duration=first,afade=t=out:st={total-1}:d=1[a]"
+           if cfg.get("voice") else f"[4:a]volume=0.9,afade=t=out:st={total-1}:d=1[a]")
     )
+    voice_in = ["-i", cfg["voice"]] if cfg.get("voice") else []
     subprocess.check_call(["ffmpeg", "-loglevel", "error", "-y", "-i", raw,
                            "-loop", "1", "-t", str(dur), "-i", f"{tmp}/badge.png",
                            "-loop", "1", "-t", str(hu), "-i", f"{tmp}/hook.png",
                            "-loop", "1", "-t", str(es), "-i", f"{tmp}/end.png",
-                           "-i", f"{tmp}/music.wav",
+                           "-i", f"{tmp}/music.wav", *voice_in,
                            "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", "24",
                            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out])
