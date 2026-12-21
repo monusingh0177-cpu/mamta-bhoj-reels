@@ -1,0 +1,6 @@
+{"intro":["Lambi si raat,","saal ki sabse lambi...","Aur Maa ki garam rasoi!"],"outro":["Raat lambi ho,","swaad Maa wala ho"],"seconds":3.6,"music_seed":3553,
+"scenes":[
+{"character":"mamta-maa-pakode","l1":"Thandi shaam,","l2":"garam besan pakode!","pack":"besan","light":[255,246,200],"dark":[110,150,40]},
+{"character":"mamta-maa-roti","l1":"Dinner mein","l2":"garam phulke!","pack":"chakki-atta","light":[255,236,214],"dark":[226,120,46]},
+{"character":"mamta-maa-halwa","l1":"Meethe mein","l2":"sooji halwa!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"dadi-pinni","l1":"Dadi ki kahani,","l2":"saath mein pinni!","pack":"chakki-atta","light":[250,228,205],"dark":[130,60,30]}]}
