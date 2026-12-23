@@ -1,0 +1,7 @@
+{"intro":["Chhuttiyan aayi!","bachche ghar aaye...","Ab Maa-Dadi ka laad!"],"outro":["Chhutti meethi,","rasoi Mamta Bhoj wali"],"seconds":3.6,"music_seed":3573,
+"scenes":[
+{"character":"mamta-maa-puri","l1":"Shaam ko garam","l2":"phooli-phooli puri!","pack":"chakki-atta","light":[255,240,210],"dark":[214,96,40]},
+{"character":"mamta-maa-halwa","l1":"Bachchon ki pasand,","l2":"sooji halwa!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"dadi-pinni","l1":"Dadi ki potli se","l2":"atte ki pinni!","pack":"chakki-atta","light":[250,228,205],"dark":[130,60,30]},
+{"character":"mamta-maa-laddoo","l1":"Dabba bhar ke","l2":"besan laddoo!","pack":"besan","light":[255,232,190],"dark":[170,100,20]},
+{"character":"halwai-uncle-laddoo","l1":"Mehmaan aaye?","l2":"boondi laddoo!","pack":"besan","light":[255,225,215],"dark":[150,25,50]}]}
