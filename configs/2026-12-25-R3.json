@@ -1,0 +1,6 @@
+{"intro":["Merry Christmas!","cookies ki khushboo","aaj ghar mein!"],"outro":["Har bite mein mithas,","Mamta Bhoj Maida se"],"seconds":3.6,"music_seed":3593,
+"scenes":[
+{"character":"kirana-uncle","l1":"Christmas cookies?","l2":"Maida yahin hai!","pack":"maida","light":[255,228,225],"dark":[170,30,40]},
+{"character":"mamta-maa-halwa","l1":"Party mein saath","l2":"garam sooji halwa!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"dadi-pinni","l1":"Dadi ki taraf se","l2":"atte ki pinni!","pack":"chakki-atta","light":[250,228,205],"dark":[130,60,30]},
+{"character":"kirana-uncle","l1":"Butter cookies,","l2":"crispy aur golden!","pack":"maida","light":[225,245,230],"dark":[30,110,60]}]}
