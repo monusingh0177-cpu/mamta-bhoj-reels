@@ -18,6 +18,8 @@ NAVY = (29, 38, 89); GOLD = (243, 200, 98)
 def L(p): return Image.open(p).convert('RGBA')
 CH = lambda n: L(f'characters/{n}.png')
 PK = {k: L(f'packs/mamta-bhoj-{k}.png') for k in ['chakki-atta', 'tandoori-atta', 'maida', 'sooji-rava', 'besan']}
+# owner's real 50 kg B2B bags (private: copy from the kit artifact into bags/): pack keys bag-maida, bag-atta, bag-suji, bag-rawa
+PK.update({f'bag-{k}': L(f'bags/{k}-50kg.png') for k in ['maida', 'atta', 'suji', 'rawa'] if os.path.exists(f'bags/{k}-50kg.png')})
 
 SCENES = [(c['character'], c['l1'], c['l2'], c['pack'], tuple(c['light']), tuple(c['dark'])) for c in CFG['scenes']]
 SD = float(CFG.get('seconds', 2.2))  # seconds per scene
@@ -78,7 +80,7 @@ def scene_frame(i, t):
     if key not in CACHE:
         c0 = fit(CH(n), 700)
         if c0.width > W - 32: c0 = c0.resize((W - 32, int(c0.height * (W - 32) / c0.width)), Image.LANCZOS)
-        CACHE[key] = (bg(light, dark), c0, fit(PK[pk], 330), (c0.getbbox() or (0, 0, 0, 0))[0])
+        CACHE[key] = (bg(light, dark), c0, fit(PK[pk], 500 if pk.startswith('bag-') else 330), (c0.getbbox() or (0, 0, 0, 0))[0])
     b, ch, pack, bx = CACHE[key]
     im = b.convert('RGBA').copy()
     # table
@@ -137,14 +139,19 @@ def outro_frame(t):
     text_center(d, 310, CFG['outro'][1], fitvar(CFG['outro'][1], 40), GOLD, int(255 * ease((t - 0.3) / 0.5)))
     keys = ['chakki-atta', 'tandoori-atta', 'maida', 'sooji-rava', 'besan']
     pos = [(20, 430), (250, 400), (480, 430), (130, 640), (370, 640)]
+    used = [sc[3] for sc in SCENES]; b2b = any(u.startswith('bag-') for u in used); ph = 240
+    if b2b:  # B2B reel: only the 50 kg bags
+        keys = [q for q in ['bag-maida', 'bag-atta', 'bag-suji', 'bag-rawa'] if q in PK]; pos = [(110, 410), (370, 410), (110, 670), (370, 670)]; ph = 250
+    elif 'besan' not in used:  # besan pack only on besan days (owner, 25 Dec 2026)
+        keys.remove('besan'); pos = [(110, 400), (370, 400), (110, 650), (370, 650)]
     for k, (key, (x, y)) in enumerate(zip(keys, pos)):
         s = ease((t - 0.3 - k * 0.15) / 0.4)
         if s > 0:
-            p = fit(PK[key], int(240 * (0.6 + 0.4 * s)))
-            shadowed(im, p, (x + (240 - p.width) // 2, y + (240 - p.height)))
+            p = fit(PK[key], int(ph * (0.6 + 0.4 * s)))
+            shadowed(im, p, (x + (240 - p.width) // 2, y + (ph - p.height)))
     d = ImageDraw.Draw(im)
     text_center(d, 960, 'ISO 9001:2015  |  FSSAI licensed', FS, (255,255,255), int(255 * ease((t - 1.2) / 0.5)))
-    text_center(d, 1020, '500 g · 1 kg · 2 kg · 5 kg  |  26 kg · 50 kg bulk', ImageFont.truetype(B + 'Poppins-Bold.ttf', 22), GOLD, int(255 * ease((t - 1.5) / 0.5)))
+    text_center(d, 1020, ('50 kg bulk packs' if b2b else '500 g · 1 kg · 2 kg · 5 kg  |  26 kg · 50 kg bulk'), ImageFont.truetype(B + 'Poppins-Bold.ttf', 22), GOLD, int(255 * ease((t - 1.5) / 0.5)))
     badge(im); cta(im)
     return im.convert('RGB')
 
