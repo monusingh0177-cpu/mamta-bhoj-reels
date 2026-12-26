@@ -1,0 +1,5 @@
+{"intro":["Bakery ka maal?","Hotel ki rasoi?","Maida 50 kg ready!"],"outro":["Bulk order ke liye","WhatsApp karo!"],"seconds":3.6,"music_seed":3603,"scenes":[
+{"character":"kirana-uncle","l1":"Bakery ke bun-cake,","l2":"Maida 50 kg","pack":"bag-maida","light":[214,228,255],"dark":[30,50,130]},
+{"character":"kirana-uncle","l1":"Hotel ke bhature,","l2":"Maida bulk mein","pack":"bag-maida","light":[225,235,255],"dark":[40,60,140]},
+{"character":"mamta-maa-halwa","l1":"Caterers ka halwa,","l2":"Suji 50 kg","pack":"bag-suji","light":[255,235,205],"dark":[120,50,25]},
+{"character":"mamta-maa-puri","l1":"Hotel ki puri,","l2":"Atta 50 kg","pack":"bag-atta","light":[255,232,215],"dark":[190,40,35]}]}
