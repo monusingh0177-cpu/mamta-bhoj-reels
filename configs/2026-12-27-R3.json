@@ -1,0 +1,6 @@
+{"intro":["Sunday special!","chhole-bhature","aaj ghar par!"],"outro":["Phoole bhature,","Mamta Bhoj Maida se"],"seconds":3.6,"music_seed":3613,
+"scenes":[
+{"character":"kirana-uncle","l1":"Bhature banane?","l2":"Maida yahin hai!","pack":"maida","light":[255,236,210],"dark":[180,90,30]},
+{"character":"mamta-maa-puri","l1":"Bachchon ke liye","l2":"garam phooli puri!","pack":"chakki-atta","light":[255,240,210],"dark":[214,96,40]},
+{"character":"mamta-maa-halwa","l1":"Meethe mein","l2":"sooji halwa!","pack":"sooji-rava","light":[255,235,200],"dark":[190,80,30]},
+{"character":"kirana-uncle","l1":"Soft, phoole","l2":"bhature har baar!","pack":"maida","light":[255,228,215],"dark":[160,50,30]}]}
