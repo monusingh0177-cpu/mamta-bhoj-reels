@@ -1,0 +1,5 @@
+{"intro":["Halwai bhaiya?","Sweet shop wale?","Maida, Suji 50 kg!"],"outro":["Rate aur order ke liye","WhatsApp karo!"],"seconds":3.6,"music_seed":3643,"scenes":[
+{"character":"kirana-uncle","l1":"Sweet shop ke liye,","l2":"Maida 50 kg","pack":"bag-maida","light":[252,240,225],"dark":[150,40,40]},
+{"character":"mamta-maa-halwa","l1":"Halwai ka halwa,","l2":"Suji 50 kg","pack":"bag-suji","light":[255,235,205],"dark":[120,50,25]},
+{"character":"kirana-uncle","l1":"Samose ke liye,","l2":"Maida, seedha mill se","pack":"bag-maida","light":[255,238,210],"dark":[170,70,20]},
+{"character":"mamta-maa-upma","l1":"Shaadi ke order?","l2":"Rawa 50 kg ready","pack":"bag-rawa","light":[245,240,220],"dark":[90,80,30]}]}
