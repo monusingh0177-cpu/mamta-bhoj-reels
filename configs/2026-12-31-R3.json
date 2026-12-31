@@ -1,0 +1,6 @@
+{"intro":["New Year party!","garam samose","ghar par banao!"],"outro":["Khasta samose,","Mamta Bhoj Maida se"],"seconds":3.6,"music_seed":3653,
+"scenes":[
+{"character":"kirana-uncle","l1":"Party ke samose?","l2":"Maida yahin hai!","pack":"maida","light":[255,236,205],"dark":[175,95,30]},
+{"character":"dhaba-chef-tandoori-roti","l1":"Party mein saath","l2":"tandoori roti!","pack":"tandoori-atta","light":[255,232,200],"dark":[150,70,25]},
+{"character":"mamta-maa-halwa","l1":"Naye saal ka meetha","l2":"sooji halwa!","pack":"sooji-rava","light":[255,238,205],"dark":[190,85,30]},
+{"character":"kirana-uncle","l1":"Khasta samosa","l2":"har baar perfect!","pack":"maida","light":[255,228,212],"dark":[160,55,30]}]}
