@@ -1,0 +1,6 @@
+{"intro":["Naya saal 2027!","Naya kaam shuru?","Distributor bano!"],"outro":["Distributor banne ke liye","WhatsApp karo!"],"seconds":3.6,"music_seed":13,"scenes":[
+{"character":"kirana-uncle","l1":"Naye saal mein,","l2":"Distributor bano","pack":"bag-atta","light":[250,238,215],"dark":[140,60,20]},
+{"character":"mamta-maa-puri","l1":"Atta 50 kg,","l2":"hotel, kirana ke liye","pack":"bag-atta","light":[255,236,200],"dark":[150,80,20]},
+{"character":"kirana-uncle","l1":"Maida 50 kg,","l2":"bakery, halwai ke liye","pack":"bag-maida","light":[252,240,225],"dark":[150,40,40]},
+{"character":"mamta-maa-halwa","l1":"Suji 50 kg,","l2":"caterers ke liye","pack":"bag-suji","light":[255,235,205],"dark":[120,50,25]},
+{"character":"mamta-maa-upma","l1":"Rawa 50 kg,","l2":"seedha mill se","pack":"bag-rawa","light":[245,240,220],"dark":[90,80,30]}]}
